@@ -18,12 +18,11 @@ about:
 
 ## About Me
 
-Hi I'm Jamin 자민. A Policy student want to contribute in AI technology.
+Hi, I'm Jamin (자민)! I'm a public policy student passionate about bridging the gap between artificial intelligence and public policy.
 
-I am a First year in MPSA at Texas A&M university, focused on Public policy analysis. 
-I'm honored to be supported by the Chan-U Ryu/Heep End GR Fellowship. I received my B.S in Sociology and Applied Artificial intelligence from Ajou University. 
+I am a first-year Master of Public Service and Administration (MPSA) student at Texas A&M University, focusing on public policy analysis. I am honored to be supported by the Chan-U Ryu/Heep End GR Fellowship. I earned my B.S. in Sociology and B.E. in Applied Artificial Intelligence from Ajou University.
 
-As a sociology student and future policy expert I aim to combine theories and statistical methods with practical policy experience.
+With an interdisciplinary background in sociology and artificial intelligence, I aspire to integrate social science theories, quantitative methods, and practical policy experience to address complex societal challenges and contribute to the responsible development and use of AI.
 
 
 ## Research Interests
