@@ -266,3 +266,38 @@ hr {
     margin: 15px auto;
   }
 }
+/* Homepage Layout */
+
+.quarto-about-trestles {
+  max-width: 1250px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+@media (min-width: 992px) {
+  .quarto-about-trestles .about-entity {
+    flex: 0 0 28%;
+    min-width: 0;
+    padding-right: 25px;
+  }
+
+  .quarto-about-trestles .about-contents {
+    flex: 1 1 72%;
+    min-width: 0;
+    padding-left: 30px;
+  }
+}
+
+.quarto-about-trestles .about-image {
+  max-width: 190px;
+  height: auto;
+}
+
+.quarto-about-trestles .subtitle {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.quarto-about-trestles .about-contents p {
+  line-height: 1.85;
+}
