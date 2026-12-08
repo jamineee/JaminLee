@@ -4,6 +4,7 @@ title: "Selected Projects"
 toc: true
 toc-location: right
 toc-title: "Projects"
+toc-depth: 2
 ---
 
 My projects explore the intersection of technology,
@@ -17,24 +18,45 @@ policy solutions.
 
 *Google–Ajou University AI Capstone Design Competition*
 
-[AI for Social Good]{.project-tag}
-[Labor Policy]{.project-tag}
 [Responsible AI]{.project-tag}
+[Labor Policy]{.project-tag}
+[AI for Social Good]{.project-tag}
 [Python]{.project-tag}
 
 ::: {.columns}
+
 ::: {.column width="65%"}
+
+An AI-powered platform designed to improve access
+to workers' compensation information while supporting
+the coexistence of artificial intelligence and human
+labor professionals.
+
+🏆 **Excellence Award (4th Place)**
+
+:::
+
+::: {.column width="35%"}
+
+[![SanZero Project Poster](images/sanzero-poster.jpg)](images/sanzero-poster.jpg)
+
+:::
+
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+
+## View Project Details
 
 ### Overview
 
-SanZero is an AI-powered platform designed to improve
-access to workers' compensation information for
-victims of occupational injuries.
+SanZero was developed as part of an AI capstone
+design course at Ajou University to improve access
+to information for victims of occupational injuries.
 
-The project explores how artificial intelligence
-can reduce information asymmetry and empower injured
-workers while complementing, rather than replacing,
-labor professionals.
+The project was guided by the concept of appropriate
+technology, emphasizing how AI can empower injured
+workers without replacing certified labor consultants.
 
 ### Key Features
 
@@ -45,27 +67,33 @@ labor professionals.
 
 ### My Role
 
+**Team Leader**
+
 - Led project planning, service design, and team coordination.
-- Integrated sociological perspectives on AI ethics and appropriate technology into the service design.
-- Developed a Python-based compensation calculator by translating existing compensation formulas into an accessible digital tool.
-- Designed a selection-based interface to simplify compensation estimates.
+- Integrated sociological perspectives on AI ethics
+  and appropriate technology into the service design.
+
+**Development**
+
+- Developed a workers' compensation calculator using Python.
+- Translated existing compensation formulas into
+  computational logic.
+- Designed a selection-based interface that allows
+  users to estimate compensation without navigating
+  complex legal formulas.
 
 ### Outcomes
 
-- Excellence Award (4th Place), Google–Ajou University AI Capstone Design Competition.
-- Developed a functional service prototype.
+- Excellence Award (4th Place) at the Google–Ajou
+  University AI Capstone Design Competition.
+- Developed an AI-powered service prototype for
+  injured workers.
 
-[Media Coverage — Money Today](https://www.mt.co.kr/policy/2025/12/15/2025121511085410827)
+### Related Links
 
-:::
+- [GitHub Organization](https://github.com/SANZERO-Ajou)
+- [Media Coverage — Money Today](https://www.mt.co.kr/policy/2025/12/15/2025121511085410827)
 
-::: {.column width="35%"}
-
-[![](images/sanzero-poster.webp){fig-alt="SanZero capstone project poster"}](images/sanzero-poster.webp)
-
-*2025 AI Capstone Design Competition Poster*
-
-:::
 :::
 
 ---
@@ -82,7 +110,28 @@ labor professionals.
 [Mixed Methods]{.project-tag}
 
 ::: {.columns}
+
 ::: {.column width="65%"}
+
+A mixed-methods investigation of neighborhood
+change, gentrification, and the lived experiences
+of residents and local business owners in Suwon.
+
+🏆 **Mayor of Suwon Commendation**
+
+:::
+
+::: {.column width="35%"}
+
+[![Gentrification Research Poster](images/gentrification-poster.jpg)](images/gentrification-poster.jpg)
+
+:::
+
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+
+## View Project Details
 
 ### Overview
 
@@ -94,25 +143,45 @@ Our team investigated whether conventional
 gentrification frameworks adequately explained
 the neighborhood changes occurring in Haenggung-dong.
 
+We also conducted comparative field research
+in Hwangnidan-gil, Gyeongju, a neighborhood
+experiencing similar urban transformations.
+
 ### Methodology
 
-- Regression analysis using public population,
+- Quantitative analysis using public population,
   rental, and business closure data.
+- Regression analysis.
 - GIS-based spatial analysis.
-- Twelve interviews, including local business owners,
+- Interviews with local business owners,
   residents, and institutional stakeholders.
-- Comparative field research in Hwangnidan-gil,
-  Gyeongju.
+- Comparative field research in Gyeongju.
 
 ### My Role
 
-- Led research planning, interview recruitment,
-  scheduling, and policy development.
-- Conducted quantitative analysis using public data.
-- Interviewed local residents, business owners,
-  and community stakeholders.
+**Team Leader**
+
+- Coordinated participant recruitment, research
+  schedules, and policy development.
 - Revised the research direction in response
   to emerging empirical findings.
+- Led the development of policy recommendations.
+
+**Quantitative Research**
+
+- Analyzed public population and rental data.
+- Examined relationships between population decline,
+  rising rents, and business closures using
+  regression analysis.
+
+**Qualitative Research**
+
+- Interviewed five local business owners and
+  four residents.
+- Interviewed representatives of local community
+  organizations and the Suwon Cultural Foundation.
+- Conducted an interview with a community
+  representative in Hwangnam-dong, Gyeongju.
 
 ### Key Findings
 
@@ -120,34 +189,38 @@ Our findings suggested that neighborhood changes
 could not be conclusively characterized as
 gentrification based on the available evidence.
 
-Rather than focusing exclusively on rent increases,
+Interviews revealed a gap between the original
+policy challenge and the actual concerns of
+local residents and business owners.
+
+Rather than focusing exclusively on rising rents,
 we identified the importance of improving residents'
 quality of life and addressing challenges associated
 with increasing tourism.
 
 ### Policy Proposal
 
-We proposed a walking-map application that encourages
-pedestrian mobility, supports local businesses,
-and enhances visitors' cultural experiences.
+We proposed a Suwon walking-map application
+designed to encourage pedestrian mobility,
+support local businesses, and enhance visitors'
+cultural experiences.
+
+The proposal emphasizes the coexistence of
+residents, visitors, local businesses, and
+cultural heritage.
 
 ### Outcomes
 
 - Received a commendation from the Mayor of Suwon.
 - Developed a walking-map policy proposal intended
   for submission to the Suwon City Council.
+- Established a social media channel to communicate
+  the project and engage with the community.
 
-[Project Instagram — Urbamest](https://www.instagram.com/urbamest/)
+### Related Links
 
-:::
+- [Project Instagram — Urbamest](https://www.instagram.com/urbamest/)
 
-::: {.column width="35%"}
-
-[![](images/gentrification-poster.webp){fig-alt="Haenggung-dong gentrification research poster"}](images/gentrification-poster.webp)
-
-*2025 Paran Semester Research Poster*
-
-:::
 :::
 
 ---
@@ -160,44 +233,68 @@ and enhances visitors' cultural experiences.
 
 [Computational Social Science]{.project-tag}
 [NLP]{.project-tag}
+[Sentiment Analysis]{.project-tag}
 [Youth Policy]{.project-tag}
-[Social Mapping]{.project-tag}
+
+A research project exploring how young people
+experience and perceive cultural spaces in Suwon
+through qualitative interviews and computational
+text analysis.
+
+::: {.callout-note collapse="true" icon="false"}
+
+## View Project Details
 
 ### Overview
 
-This project explored how young people experience
-and perceive cultural spaces in Suwon.
+This project explored the lived experiences
+of young people in Suwon by mapping their
+subjective perceptions of urban cultural spaces.
 
 Rather than relying exclusively on conventional
-geographic representations, we sought to capture
-the subjective meanings associated with urban
-spaces from the perspectives of young residents.
+geographic representations, we sought to understand
+the economic, cultural, and everyday activities
+that shape young people's experiences of the city.
 
 ### Methodology
 
 - Literature reviews and expert interviews.
-- Eight interview sessions, including three focus
-  group interviews.
+- Eight interview sessions, including three
+  focus group interviews.
 - Qualitative text analysis.
 - Word cloud visualization using Python.
 - Sentiment analysis of interview transcripts.
 
 ### My Role
 
-- Led an interdisciplinary research team.
+**Team Leader**
+
+- Led the research team.
 - Managed participant recruitment, scheduling,
   and project budgets.
-- Conducted interviews, including an English-language
-  session with international exchange students.
+
+**Qualitative Research**
+
+- Conducted interviews and focus group discussions.
+- Led an English-language interview session
+  with international exchange students.
+
+**Computational Analysis**
+
 - Introduced computational text analysis methods
-  into the qualitative research design.
+  into an initially interview-centered research project.
+- Developed word cloud visualizations using Python.
+- Conducted sentiment analysis to examine young
+  people's perceptions of different neighborhoods.
 
 ### Outcomes
 
 - Developed visualizations of young people's
-  perceptions of different neighborhoods in Suwon.
+  perceptions of cultural spaces in Suwon.
 - Produced a research booklet and delivered it
   to the Suwon Cultural Foundation.
+
+:::
 
 ---
 
@@ -211,23 +308,36 @@ spaces from the perspectives of young residents.
 [Labor Policy]{.project-tag}
 [International Field Research]{.project-tag}
 
-### Overview
+An international field research project examining
+Danish labor policy through interviews with
+policymakers, researchers, employers, and workers.
 
-This project examined Danish labor policy through
-international field research and interviews with
-labor market stakeholders.
+::: {.callout-note collapse="true" icon="false"}
+
+## View Project Details
+
+### Overview
 
 As part of the Ajou Global Challenger Program,
 our team conducted an eight-day research trip
-to Copenhagen.
+to Copenhagen to explore Danish labor policy
+and labor market institutions.
 
-### Research Activities
+The project combined preliminary research
+in South Korea with international field interviews.
 
-Prior to the field visit, we interviewed Korean
-academics, policymakers, media professionals,
-and representatives of the Danish Embassy in Korea.
+### Preliminary Research in South Korea
 
-In Denmark, we conducted interviews with:
+We conducted interviews with:
+
+- Professor Jae-jin Yang, Yonsei University
+- National Assembly member Kim Young-jin
+- Oh Yeon-ho, founder of OhmyNews
+- Representatives of the Danish Embassy in Korea
+
+### Field Research in Denmark
+
+We conducted interviews with:
 
 - Confederation of Danish Employers (DA)
 - Labor law professionals
@@ -240,6 +350,8 @@ In Denmark, we conducted interviews with:
 ### My Role
 
 - Coordinated interview recruitment and scheduling.
-- Conducted all field interviews in English.
-- Explored Danish labor market institutions
+- Conducted all interviews in Denmark in English.
+- Examined Danish labor market institutions
   through comparative policy research.
+
+:::

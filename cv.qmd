@@ -1,32 +1,166 @@
 
 ---
 title: "Curriculum Vitae"
+toc: true
+toc-location: right
+toc-title: "Contents"
 ---
 
 ## Education
 
-**Your University**
+### Texas A&M University
 
-Degree / Major
+**Master of Public Service and Administration (MPSA)**  
+2026 – Present
 
-2025 – Present
+- Focus: Public Policy Analysis
+- Chan-U Ryu/Heep End GR Fellowship
 
-## Research Experience
+### Ajou University
 
-Coming soon.
+- B.S. in Sociology
+- B.E. in Applied Artificial Intelligence
 
 ## Professional Experience
 
-Coming soon.
+### Education Content Creator
 
-## Teaching Experience
+**Ringle | Education Startup**  
+January 2026 – May 2026
 
-Coming soon.
+- Wrote English-language educational articles for Korean learners.
+- Collaborated with team members to develop educational content aligned with learner needs.
+- Conducted research to improve content quality and learner engagement.
 
-## Awards and Honors
+### Undergraduate Teaching Assistant
 
-Coming soon.
+**Ajou University**  
+September 2023 – December 2023
+
+- Graded student assignments for *Introduction to Big Data*, ensuring consistent evaluation criteria, accuracy, and timely feedback.
+- Monitored student attendance and supported daily course operations.
+- Assisted the instructor with lecture delivery and academic record management.
+
+## Research Experience & Projects
+
+### Research on Immigration Policy
+
+**Lab for Economic Development Research, Texas A&M University**  
+Student Technician | September 2026 – Present
+
+- Process and analyze large-scale text datasets using R and Large Language Models (LLMs).
+- Support ongoing academic research on immigration policy.
+
+### Research on Urban Gentrification in Haenggung-dong, Suwon
+
+**Ajou Paran Semester**  
+Team Leader | Fall 2025
+
+- Conducted an in-depth analysis of urban gentrification by integrating textual data analysis with interviews of local business owners and residents.
+- Developed policy recommendations to promote sustainable urban development while preserving cultural districts and residential communities.
+- Presented research findings and policy recommendations to Suwon City officials.
+
+### Urban Social Mapping: Youth Cultural Landscapes in Suwon
+
+**Suwon Cultural Foundation-Sponsored Project**  
+Team Leader | 2024
+
+- Led an interdisciplinary team in mapping the cultural experiences of young people in Suwon using computational social science methods.
+- Expanded an interview-based research project by introducing Natural Language Processing (NLP) techniques, including sentiment analysis.
+- Designed an interactive cultural mapping website for data visualization and community engagement.
+
+### AI Integration in Academic Social Networks
+
+**Sociology Seminar, Ajou University**  
+Spring 2024
+
+- Analyzed AI adoption patterns across 12 international universities.
+- Developed a framework for responsible AI integration in undergraduate social science education.
+
+### Legal Consciousness and Social Behavior Analysis
+
+**Data Analysis Course, Ajou University**  
+Fall 2023
+
+- Examined the relationship between legal education and compliance behavior using national survey data (n = 38).
+- Applied correlation analysis, measures of association, and cross-tabulation in R.
+- Created data visualizations to explore factors associated with legal compliance across demographic groups.
+
+### Cyberbullying Prediction Model
+
+**Machine Learning Course, Ajou University**  
+Fall 2022
+
+- Developed machine learning models to predict cyberbullying behavior using a national dataset (n = 9,017).
+- Implemented Decision Tree, Support Vector Machine (SVM), and Logistic Regression algorithms in Python.
+- Adapted classification frameworks to identify potential patterns of online aggression.
+- Explored the potential application of predictive modeling to targeted educational interventions and cyberbullying prevention.
+
+### Analysis of Gen Z Political Awareness
+
+**Ajou Paran Semester Project**  
+Fall 2022
+
+- Analyzed textual data from 50 interviews exploring young people's political attitudes.
+- Applied text analysis techniques in Python and data visualization methods in R.
+
+## Leadership & Academic Engagement
+
+### AI Safety and Governance Fellowship
+
+**Texas A&M University**  
+October 2026 – Present
+
+- Examine frontier AI regulation, compute governance, and international coordination as part of the TAS Governance Fellowship.
+
+### Active Member
+
+**Bush Cyber Club, Texas A&M University**  
+September 2026 – Present
+
+- Explore cybersecurity principles and policy frameworks through weekly literature reviews and collaborative discussions.
+- Engage with industry experts and researchers through specialized public lectures on cybersecurity.
+
+### Deputy Editor
+
+**Ajou University Newspaper**  
+March 2021 – August 2023
+
+- Interviewed professors, professionals, and community stakeholders to research and write news articles.
+- Planned orientations, workshops, and training sessions for new members.
+- Recruited, interviewed, and selected new members while supporting their onboarding and professional development.
+- Coordinated publication schedules and facilitated communication across the editorial team.
+
+## Fellowships & Awards
+
+- **Chan-U Ryu/Heep End GR Fellowship**, Texas A&M University
 
 ## Technical Skills
 
-Coming soon.
+### Programming & Data Analysis
+
+- R
+- Python
+- Stata
+
+### Research & Computational Methods
+
+- Quantitative Data Analysis
+- Statistical Modeling
+- Natural Language Processing (NLP)
+- Machine Learning
+- Large Language Models (LLMs)
+- Text Analysis
+- Sentiment Analysis
+- Data Visualization
+
+### Office & Collaboration
+
+- Microsoft Office (Excel, PowerPoint, Word)
+- Google Workspace
+- Notion
+
+## Languages
+
+- **Korean:** Native
+- **English:** Fluent
