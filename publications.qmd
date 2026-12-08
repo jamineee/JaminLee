@@ -1,20 +1,105 @@
 
 ---
-title: "Publications"
+title: "Publications & Writing"
+toc: true
+toc-location: right
+toc-title: "Contents"
 ---
 
-## Journal Articles
+My writing explores social issues, regional inequality,
+youth experiences, and public affairs through journalism
+and research-informed storytelling.
 
-Coming soon.
+## Media & Public Writing
 
-## Working Papers
+### Gyeonggi Ilbo (경기일보)
 
-Coming soon.
+**Youth in Gyeonggi Province: Why Do They Leave for Seoul?**
 
-## Conference Presentations
+*Seven-part Special Report | July–August 2024*
 
-Coming soon.
+**Role: Team Leader & Reporter**
 
-## Research Reports
+::: {.columns}
+::: {.column width="65%"}
 
-Coming soon.
+This collaborative journalism project investigated
+why young people in Gyeonggi Province increasingly
+seek employment, education, and cultural opportunities
+in Seoul.
+
+Our team of four former university newspaper
+reporters explored regional inequality and the
+challenges young people face in imagining their
+future outside the capital.
+
+I led communication with the newspaper, coordinated
+the reporting team, and conducted field reporting
+across multiple cities in Gyeonggi Province.
+
+:::
+
+::: {.column width="35%"}
+
+[![](images/gyeonggi-ilbo.webp){fig-alt="Gyeonggi Ilbo newspaper front page"}](images/gyeonggi-ilbo.webp)
+
+*Gyeonggi Ilbo, August 13, 2024*
+
+:::
+:::
+
+#### Published Articles
+
+1. [Young People in Gyeonggi Increasingly Move to Seoul](https://www.kyeonggi.com/article/20240728580232)
+
+2. [Jobs and Infrastructure: Why Young People Choose Seoul](https://www.kyeonggi.com/article/20240728580234)
+
+3. [Seeking Educational Opportunities in Seoul](https://www.kyeonggi.com/article/20240806580345)
+
+4. [Young People in Gyeonggi Move to Seoul for Employment](https://www.kyeonggi.com/article/20240812580315)
+
+5. [Exhibitions and Performances: Cultural Life in Seoul](https://www.kyeonggi.com/article/20240820580226)
+
+6. [Jobs, Culture, and Education Attract Young Residents](https://www.kyeonggi.com/article/20240826580353)
+
+7. [Help Us Build a Future in Our Hometowns](https://www.kyeonggi.com/article/20240826580357)
+
+*All articles are published in Korean. English titles
+are provided for international readers.*
+
+---
+
+## University Journalism
+
+### Ajou University Newspaper (아주대학보)
+
+**Reporter & Deputy Editor**
+
+*March 2021 – August 2023*
+
+During my two and a half years at the university
+newspaper, I wrote 50 articles covering campus life,
+social issues, culture, and public affairs.
+
+As Deputy Editor, I helped coordinate a team of
+15 reporters, improve editorial workflows, and
+support the development of new journalists.
+
+#### Selected Articles
+
+**[Young People Under Pressure for Self-Improvement](https://press.ajou.ac.kr/news/articleView.html?idxno=2875)**
+
+June 10, 2022
+
+An exploration of youth culture and the growing
+pressure for productivity and self-improvement.
+
+**[Humans Influenced by Nonhuman Agency: On Lim Seung-yu](https://press.ajou.ac.kr/news/articleView.html?idxno=3222)**
+
+March 2, 2023
+
+**[Ajou University's Festival Returns After Three Years](https://press.ajou.ac.kr/news/articleView.html?idxno=3026)**
+
+October 12, 2022
+
+*Selected articles are published in Korean.*

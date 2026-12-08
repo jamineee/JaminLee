@@ -163,3 +163,53 @@ thead {
     font-size: 18px;
   }
 }
+
+/* Research Project Tags */
+
+.project-tag {
+  display: inline-block;
+  background-color: #e5eddd;
+  color: #49643d;
+  border: 1px solid #d3e0c8;
+  padding: 4px 12px;
+  margin: 3px 4px 6px 0;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* Project and Publication Images */
+
+.quarto-figure img {
+  border-radius: 8px;
+  border: 1px solid #dce5d6;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+figcaption {
+  font-size: 0.8rem;
+  color: #71806b;
+}
+
+.column {
+  padding: 8px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #dce5d6;
+  margin: 40px 0;
+}
+
+/* Responsive Project Layout */
+
+@media (max-width: 768px) {
+  .columns {
+    display: block !important;
+  }
+
+  .column {
+    width: 100% !important;
+    padding: 0;
+  }
+}

@@ -30,23 +30,37 @@
   {
     "objectID": "projects.html",
     "href": "projects.html",
-    "title": "Projects",
+    "title": "Selected Projects",
     "section": "",
-    "text": "Description of the project.\n\n\n\nDescription of the project.\n\n\n\nDescription of the project."
+    "text": "My projects explore the intersection of technology, society, and public policy through interdisciplinary research, computational methods, and practical policy solutions."
   },
   {
-    "objectID": "projects.html#selected-projects",
-    "href": "projects.html#selected-projects",
-    "title": "Projects",
-    "section": "",
-    "text": "Description of the project.\n\n\n\nDescription of the project.\n\n\n\nDescription of the project."
+    "objectID": "projects.html#sanzero-산재로-ai-for-workers-compensation",
+    "href": "projects.html#sanzero-산재로-ai-for-workers-compensation",
+    "title": "Selected Projects",
+    "section": "SanZero (산재로): AI for Workers’ Compensation",
+    "text": "SanZero (산재로): AI for Workers’ Compensation\n2025 | Team Leader\nGoogle–Ajou University AI Capstone Design Competition\nAI for Social Good Labor Policy Responsible AI Python\n\n\n\nOverview\nSanZero is an AI-powered platform designed to improve access to workers’ compensation information for victims of occupational injuries.\nThe project explores how artificial intelligence can reduce information asymmetry and empower injured workers while complementing, rather than replacing, labor professionals.\n\n\nKey Features\n\nAI-powered legal precedent retrieval\nDisability grade prediction\nWorkers’ compensation calculator\nConnection to certified labor consultants\n\n\n\nMy Role\n\nLed project planning, service design, and team coordination.\nIntegrated sociological perspectives on AI ethics and appropriate technology into the service design.\nDeveloped a Python-based compensation calculator by translating existing compensation formulas into an accessible digital tool.\nDesigned a selection-based interface to simplify compensation estimates.\n\n\n\nOutcomes\n\nExcellence Award (4th Place), Google–Ajou University AI Capstone Design Competition.\nDeveloped a functional service prototype.\n\nMedia Coverage — Money Today\n\n\n\n2025 AI Capstone Design Competition Poster"
   },
   {
-    "objectID": "projects.html#technical-skills",
-    "href": "projects.html#technical-skills",
-    "title": "Projects",
-    "section": "Technical Skills",
-    "text": "Technical Skills\n\nR\nPython\nStata\nData Visualization\nStatistical Analysis"
+    "objectID": "projects.html#urban-gentrification-in-haenggung-dong-suwon",
+    "href": "projects.html#urban-gentrification-in-haenggung-dong-suwon",
+    "title": "Selected Projects",
+    "section": "Urban Gentrification in Haenggung-dong, Suwon",
+    "text": "Urban Gentrification in Haenggung-dong, Suwon\nFall 2025 | Team Leader\nAjou Paran Semester — Blue Extreme\nUrban Policy GIS Regression Analysis Mixed Methods\n\n\n\nOverview\nThis project originated from a policy challenge proposed by the City of Suwon concerning urban gentrification and rising commercial rents.\nOur team investigated whether conventional gentrification frameworks adequately explained the neighborhood changes occurring in Haenggung-dong.\n\n\nMethodology\n\nRegression analysis using public population, rental, and business closure data.\nGIS-based spatial analysis.\nTwelve interviews, including local business owners, residents, and institutional stakeholders.\nComparative field research in Hwangnidan-gil, Gyeongju.\n\n\n\nMy Role\n\nLed research planning, interview recruitment, scheduling, and policy development.\nConducted quantitative analysis using public data.\nInterviewed local residents, business owners, and community stakeholders.\nRevised the research direction in response to emerging empirical findings.\n\n\n\nKey Findings\nOur findings suggested that neighborhood changes could not be conclusively characterized as gentrification based on the available evidence.\nRather than focusing exclusively on rent increases, we identified the importance of improving residents’ quality of life and addressing challenges associated with increasing tourism.\n\n\nPolicy Proposal\nWe proposed a walking-map application that encourages pedestrian mobility, supports local businesses, and enhances visitors’ cultural experiences.\n\n\nOutcomes\n\nReceived a commendation from the Mayor of Suwon.\nDeveloped a walking-map policy proposal intended for submission to the Suwon City Council.\n\nProject Instagram — Urbamest\n\n\n\n2025 Paran Semester Research Poster"
+  },
+  {
+    "objectID": "projects.html#urban-social-mapping-youth-cultural-landscapes-in-suwon",
+    "href": "projects.html#urban-social-mapping-youth-cultural-landscapes-in-suwon",
+    "title": "Selected Projects",
+    "section": "Urban Social Mapping: Youth Cultural Landscapes in Suwon",
+    "text": "Urban Social Mapping: Youth Cultural Landscapes in Suwon\n2024 | Team Leader\nSuwon Cultural Foundation-Sponsored Research Project\nComputational Social Science NLP Youth Policy Social Mapping\n\nOverview\nThis project explored how young people experience and perceive cultural spaces in Suwon.\nRather than relying exclusively on conventional geographic representations, we sought to capture the subjective meanings associated with urban spaces from the perspectives of young residents.\n\n\nMethodology\n\nLiterature reviews and expert interviews.\nEight interview sessions, including three focus group interviews.\nQualitative text analysis.\nWord cloud visualization using Python.\nSentiment analysis of interview transcripts.\n\n\n\nMy Role\n\nLed an interdisciplinary research team.\nManaged participant recruitment, scheduling, and project budgets.\nConducted interviews, including an English-language session with international exchange students.\nIntroduced computational text analysis methods into the qualitative research design.\n\n\n\nOutcomes\n\nDeveloped visualizations of young people’s perceptions of different neighborhoods in Suwon.\nProduced a research booklet and delivered it to the Suwon Cultural Foundation."
+  },
+  {
+    "objectID": "projects.html#exploring-danish-labor-policy",
+    "href": "projects.html#exploring-danish-labor-policy",
+    "title": "Selected Projects",
+    "section": "Exploring Danish Labor Policy",
+    "text": "Exploring Danish Labor Policy\nAjou Global Challenger Program\nCopenhagen, Denmark\nComparative Public Policy Labor Policy International Field Research\n\nOverview\nThis project examined Danish labor policy through international field research and interviews with labor market stakeholders.\nAs part of the Ajou Global Challenger Program, our team conducted an eight-day research trip to Copenhagen.\n\n\nResearch Activities\nPrior to the field visit, we interviewed Korean academics, policymakers, media professionals, and representatives of the Danish Embassy in Korea.\nIn Denmark, we conducted interviews with:\n\nConfederation of Danish Employers (DA)\nLabor law professionals\nMembers of the Danish Parliament\nKorean workers residing in Denmark\nProfessor Thomas Bredgaard, Aalborg University\nInternational affairs representatives from the Danish Ministry of Employment\n\n\n\nMy Role\n\nCoordinated interview recruitment and scheduling.\nConducted all field interviews in English.\nExplored Danish labor market institutions through comparative policy research."
   },
   {
     "objectID": "cv.html",
@@ -137,14 +151,14 @@
     "href": "index.html",
     "title": "Jamin Lee",
     "section": "",
-    "text": "Hi I’m Jamin 자민. A Policy student want to contribute in AI technolocy.\nI am a First year in MPSA at Texas A&M university, focused on Public policy analysis. I’m honored to be supported by the Chan-U Ryu/Heep End GR Fellowship. I received my B.S in Sociology and Applied Artificial intelligence from Ajou University.\nAs a sociology student and future policy expert I aim to combine theories and statistical methods with practical policy experience."
+    "text": "Hi, I’m Jamin (자민)! I’m a public policy student passionate about bridging the gap between artificial intelligence and public policy.\nI am a first-year Master of Public Service and Administration (MPSA) student at Texas A&M University, focusing on public policy analysis. I am honored to be supported by the Chan-U Ryu/Heep End GR Fellowship. I earned my B.S. in Sociology and B.E. in Applied Artificial Intelligence from Ajou University.\nWith an interdisciplinary background in sociology and artificial intelligence, I aspire to integrate social science theories, quantitative methods, and practical policy experience to address complex societal challenges and contribute to the responsible development and use of AI."
   },
   {
     "objectID": "index.html#about-me",
     "href": "index.html#about-me",
     "title": "Jamin Lee",
     "section": "",
-    "text": "Hi I’m Jamin 자민. A Policy student want to contribute in AI technolocy.\nI am a First year in MPSA at Texas A&M university, focused on Public policy analysis. I’m honored to be supported by the Chan-U Ryu/Heep End GR Fellowship. I received my B.S in Sociology and Applied Artificial intelligence from Ajou University.\nAs a sociology student and future policy expert I aim to combine theories and statistical methods with practical policy experience."
+    "text": "Hi, I’m Jamin (자민)! I’m a public policy student passionate about bridging the gap between artificial intelligence and public policy.\nI am a first-year Master of Public Service and Administration (MPSA) student at Texas A&M University, focusing on public policy analysis. I am honored to be supported by the Chan-U Ryu/Heep End GR Fellowship. I earned my B.S. in Sociology and B.E. in Applied Artificial Intelligence from Ajou University.\nWith an interdisciplinary background in sociology and artificial intelligence, I aspire to integrate social science theories, quantitative methods, and practical policy experience to address complex societal challenges and contribute to the responsible development and use of AI."
   },
   {
     "objectID": "index.html#research-interests",
@@ -158,41 +172,27 @@
     "href": "index.html#education",
     "title": "Jamin Lee",
     "section": "Education",
-    "text": "Education\nTexas A&M - The Bush School of Government and Public service\nMaster’s Degree\n2026 – Present\nAjou University B.S sociology B.E Applied Artificial Intelligence\n2021 - 2026"
+    "text": "Education\nTexas A&M - The Bush School of Government and Public service\nMaster’s Degree\n2026 – Present\nAjou University\nB.S sociology B.E Applied Artificial Intelligence\n2021 - 2026"
   },
   {
     "objectID": "publications.html",
     "href": "publications.html",
-    "title": "Publications",
+    "title": "Publications & Writing",
     "section": "",
-    "text": "Coming soon."
+    "text": "My writing explores social issues, regional inequality, youth experiences, and public affairs through journalism and research-informed storytelling."
   },
   {
-    "objectID": "publications.html#journal-articles",
-    "href": "publications.html#journal-articles",
-    "title": "Publications",
-    "section": "",
-    "text": "Coming soon."
+    "objectID": "publications.html#media-public-writing",
+    "href": "publications.html#media-public-writing",
+    "title": "Publications & Writing",
+    "section": "Media & Public Writing",
+    "text": "Media & Public Writing\n\nGyeonggi Ilbo (경기일보)\nYouth in Gyeonggi Province: Why Do They Leave for Seoul?\nSeven-part Special Report | July–August 2024\nRole: Team Leader & Reporter\n\n\nThis collaborative journalism project investigated why young people in Gyeonggi Province increasingly seek employment, education, and cultural opportunities in Seoul.\nOur team of four former university newspaper reporters explored regional inequality and the challenges young people face in imagining their future outside the capital.\nI led communication with the newspaper, coordinated the reporting team, and conducted field reporting across multiple cities in Gyeonggi Province.\n\n\nGyeonggi Ilbo, August 13, 2024\n\n\n\nPublished Articles\n\nYoung People in Gyeonggi Increasingly Move to Seoul\nJobs and Infrastructure: Why Young People Choose Seoul\nSeeking Educational Opportunities in Seoul\nYoung People in Gyeonggi Move to Seoul for Employment\nExhibitions and Performances: Cultural Life in Seoul\nJobs, Culture, and Education Attract Young Residents\nHelp Us Build a Future in Our Hometowns\n\nAll articles are published in Korean. English titles are provided for international readers."
   },
   {
-    "objectID": "publications.html#working-papers",
-    "href": "publications.html#working-papers",
-    "title": "Publications",
-    "section": "Working Papers",
-    "text": "Working Papers\nComing soon."
-  },
-  {
-    "objectID": "publications.html#conference-presentations",
-    "href": "publications.html#conference-presentations",
-    "title": "Publications",
-    "section": "Conference Presentations",
-    "text": "Conference Presentations\nComing soon."
-  },
-  {
-    "objectID": "publications.html#research-reports",
-    "href": "publications.html#research-reports",
-    "title": "Publications",
-    "section": "Research Reports",
-    "text": "Research Reports\nComing soon."
+    "objectID": "publications.html#university-journalism",
+    "href": "publications.html#university-journalism",
+    "title": "Publications & Writing",
+    "section": "University Journalism",
+    "text": "University Journalism\n\nAjou University Newspaper (아주대학보)\nReporter & Deputy Editor\nMarch 2021 – August 2023\nDuring my two and a half years at the university newspaper, I wrote 50 articles covering campus life, social issues, culture, and public affairs.\nAs Deputy Editor, I helped coordinate a team of 15 reporters, improve editorial workflows, and support the development of new journalists.\n\nSelected Articles\nYoung People Under Pressure for Self-Improvement\nJune 10, 2022\nAn exploration of youth culture and the growing pressure for productivity and self-improvement.\nHumans Influenced by Nonhuman Agency: On Lim Seung-yu\nMarch 2, 2023\nAjou University’s Festival Returns After Three Years\nOctober 12, 2022\nSelected articles are published in Korean."
   }
 ]

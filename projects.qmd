@@ -1,26 +1,245 @@
 
 ---
-title: "Projects"
+title: "Selected Projects"
+toc: true
+toc-location: right
+toc-title: "Projects"
 ---
 
-## Selected Projects
+My projects explore the intersection of technology,
+society, and public policy through interdisciplinary
+research, computational methods, and practical
+policy solutions.
 
-### Policy Analysis
+## SanZero (산재로): AI for Workers' Compensation
 
-Description of the project.
+**2025 | Team Leader**
 
-### Data Analysis
+*Google–Ajou University AI Capstone Design Competition*
 
-Description of the project.
+[AI for Social Good]{.project-tag}
+[Labor Policy]{.project-tag}
+[Responsible AI]{.project-tag}
+[Python]{.project-tag}
 
-### Research Project
+::: {.columns}
+::: {.column width="65%"}
 
-Description of the project.
+### Overview
 
-## Technical Skills
+SanZero is an AI-powered platform designed to improve
+access to workers' compensation information for
+victims of occupational injuries.
 
-- R
-- Python
-- Stata
-- Data Visualization
-- Statistical Analysis
+The project explores how artificial intelligence
+can reduce information asymmetry and empower injured
+workers while complementing, rather than replacing,
+labor professionals.
+
+### Key Features
+
+- AI-powered legal precedent retrieval
+- Disability grade prediction
+- Workers' compensation calculator
+- Connection to certified labor consultants
+
+### My Role
+
+- Led project planning, service design, and team coordination.
+- Integrated sociological perspectives on AI ethics and appropriate technology into the service design.
+- Developed a Python-based compensation calculator by translating existing compensation formulas into an accessible digital tool.
+- Designed a selection-based interface to simplify compensation estimates.
+
+### Outcomes
+
+- Excellence Award (4th Place), Google–Ajou University AI Capstone Design Competition.
+- Developed a functional service prototype.
+
+[Media Coverage — Money Today](https://www.mt.co.kr/policy/2025/12/15/2025121511085410827)
+
+:::
+
+::: {.column width="35%"}
+
+[![](images/sanzero-poster.webp){fig-alt="SanZero capstone project poster"}](images/sanzero-poster.webp)
+
+*2025 AI Capstone Design Competition Poster*
+
+:::
+:::
+
+---
+
+## Urban Gentrification in Haenggung-dong, Suwon
+
+**Fall 2025 | Team Leader**
+
+*Ajou Paran Semester — Blue Extreme*
+
+[Urban Policy]{.project-tag}
+[GIS]{.project-tag}
+[Regression Analysis]{.project-tag}
+[Mixed Methods]{.project-tag}
+
+::: {.columns}
+::: {.column width="65%"}
+
+### Overview
+
+This project originated from a policy challenge
+proposed by the City of Suwon concerning urban
+gentrification and rising commercial rents.
+
+Our team investigated whether conventional
+gentrification frameworks adequately explained
+the neighborhood changes occurring in Haenggung-dong.
+
+### Methodology
+
+- Regression analysis using public population,
+  rental, and business closure data.
+- GIS-based spatial analysis.
+- Twelve interviews, including local business owners,
+  residents, and institutional stakeholders.
+- Comparative field research in Hwangnidan-gil,
+  Gyeongju.
+
+### My Role
+
+- Led research planning, interview recruitment,
+  scheduling, and policy development.
+- Conducted quantitative analysis using public data.
+- Interviewed local residents, business owners,
+  and community stakeholders.
+- Revised the research direction in response
+  to emerging empirical findings.
+
+### Key Findings
+
+Our findings suggested that neighborhood changes
+could not be conclusively characterized as
+gentrification based on the available evidence.
+
+Rather than focusing exclusively on rent increases,
+we identified the importance of improving residents'
+quality of life and addressing challenges associated
+with increasing tourism.
+
+### Policy Proposal
+
+We proposed a walking-map application that encourages
+pedestrian mobility, supports local businesses,
+and enhances visitors' cultural experiences.
+
+### Outcomes
+
+- Received a commendation from the Mayor of Suwon.
+- Developed a walking-map policy proposal intended
+  for submission to the Suwon City Council.
+
+[Project Instagram — Urbamest](https://www.instagram.com/urbamest/)
+
+:::
+
+::: {.column width="35%"}
+
+[![](images/gentrification-poster.webp){fig-alt="Haenggung-dong gentrification research poster"}](images/gentrification-poster.webp)
+
+*2025 Paran Semester Research Poster*
+
+:::
+:::
+
+---
+
+## Urban Social Mapping: Youth Cultural Landscapes in Suwon
+
+**2024 | Team Leader**
+
+*Suwon Cultural Foundation-Sponsored Research Project*
+
+[Computational Social Science]{.project-tag}
+[NLP]{.project-tag}
+[Youth Policy]{.project-tag}
+[Social Mapping]{.project-tag}
+
+### Overview
+
+This project explored how young people experience
+and perceive cultural spaces in Suwon.
+
+Rather than relying exclusively on conventional
+geographic representations, we sought to capture
+the subjective meanings associated with urban
+spaces from the perspectives of young residents.
+
+### Methodology
+
+- Literature reviews and expert interviews.
+- Eight interview sessions, including three focus
+  group interviews.
+- Qualitative text analysis.
+- Word cloud visualization using Python.
+- Sentiment analysis of interview transcripts.
+
+### My Role
+
+- Led an interdisciplinary research team.
+- Managed participant recruitment, scheduling,
+  and project budgets.
+- Conducted interviews, including an English-language
+  session with international exchange students.
+- Introduced computational text analysis methods
+  into the qualitative research design.
+
+### Outcomes
+
+- Developed visualizations of young people's
+  perceptions of different neighborhoods in Suwon.
+- Produced a research booklet and delivered it
+  to the Suwon Cultural Foundation.
+
+---
+
+## Exploring Danish Labor Policy
+
+*Ajou Global Challenger Program*
+
+*Copenhagen, Denmark*
+
+[Comparative Public Policy]{.project-tag}
+[Labor Policy]{.project-tag}
+[International Field Research]{.project-tag}
+
+### Overview
+
+This project examined Danish labor policy through
+international field research and interviews with
+labor market stakeholders.
+
+As part of the Ajou Global Challenger Program,
+our team conducted an eight-day research trip
+to Copenhagen.
+
+### Research Activities
+
+Prior to the field visit, we interviewed Korean
+academics, policymakers, media professionals,
+and representatives of the Danish Embassy in Korea.
+
+In Denmark, we conducted interviews with:
+
+- Confederation of Danish Employers (DA)
+- Labor law professionals
+- Members of the Danish Parliament
+- Korean workers residing in Denmark
+- Professor Thomas Bredgaard, Aalborg University
+- International affairs representatives from
+  the Danish Ministry of Employment
+
+### My Role
+
+- Coordinated interview recruitment and scheduling.
+- Conducted all field interviews in English.
+- Explored Danish labor market institutions
+  through comparative policy research.
