@@ -1,0 +1,26 @@
+{
+  "about.qmd": {
+    "about.html": "2d0886c7"
+  },
+  "index.qmd": {
+    "index.html": "dc0c450c"
+  },
+  "contact.qmd": {
+    "contact.html": "a0753e71"
+  },
+  "cv.qmd": {
+    "cv.html": "2bd5133a"
+  },
+  "projects.qmd": {
+    "projects.html": "9ef9c7b2"
+  },
+  "Publications.qmd": {
+    "Publications.html": "646650d4"
+  },
+  "research.qmd": {
+    "research.html": "c2dbb498"
+  },
+  "publications.qmd": {
+    "publications.html": "520dc747"
+  }
+}

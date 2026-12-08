@@ -1,0 +1,26 @@
+
+---
+title: "Projects"
+---
+
+## Selected Projects
+
+### Policy Analysis
+
+Description of the project.
+
+### Data Analysis
+
+Description of the project.
+
+### Research Project
+
+Description of the project.
+
+## Technical Skills
+
+- R
+- Python
+- Stata
+- Data Visualization
+- Statistical Analysis

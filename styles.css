@@ -1,0 +1,165 @@
+
+/* =========================
+   Color Palette
+   ========================= */
+
+:root {
+  --sage-light: #e1ebd4;
+  --sage-medium: #a8bf99;
+  --sage-dark: #49643d;
+  --sage-hover: #354b30;
+  --background: #fafbf8;
+  --text: #303830;
+  --border: #dce5d6;
+}
+
+/* Body */
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Navigation Bar */
+
+.navbar {
+  background-color: var(--sage-light) !important;
+  border-bottom: 1px solid var(--border);
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+.navbar-brand {
+  color: var(--sage-dark) !important;
+  font-weight: 700;
+  font-size: 22px;
+}
+
+.navbar .nav-link {
+  color: var(--sage-dark) !important;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.navbar .nav-link:hover {
+  color: var(--sage-hover) !important;
+}
+
+.navbar .nav-link.active {
+  font-weight: 700;
+}
+
+/* Headings */
+
+h1, h2, h3, h4 {
+  color: var(--sage-dark);
+  font-weight: 600;
+}
+
+h1 {
+  font-size: 2.2rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin-top: 32px;
+}
+
+h3 {
+  font-size: 1.2rem;
+}
+
+/* Links */
+
+a {
+  color: var(--sage-dark);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--sage-hover);
+  text-decoration: underline;
+}
+
+/* Profile Image */
+
+.about-image {
+  border-radius: 12px !important;
+}
+
+/* Profile Buttons */
+
+.about-link {
+  background-color: #edf3e7;
+  border: 1px solid var(--sage-medium) !important;
+  color: var(--sage-dark) !important;
+  border-radius: 6px !important;
+  padding: 7px 12px !important;
+  transition: background-color 0.2s ease;
+}
+
+.about-link:hover {
+  background-color: var(--sage-light);
+  text-decoration: none;
+}
+
+/* Main Content */
+
+#quarto-content {
+  padding-top: 25px;
+}
+
+p {
+  margin-bottom: 1.2rem;
+}
+
+li {
+  margin-bottom: 5px;
+}
+
+/* Tables */
+
+table {
+  border-color: var(--border);
+}
+
+thead {
+  background-color: var(--sage-light);
+}
+
+/* Footer */
+
+.nav-footer {
+  background-color: var(--sage-light);
+  color: var(--sage-dark);
+  border-top: 1px solid var(--border);
+  padding: 18px;
+}
+
+/* Text Selection */
+
+::selection {
+  background-color: #d1e3c2;
+  color: var(--sage-dark);
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .navbar-brand {
+    font-size: 18px;
+  }
+}

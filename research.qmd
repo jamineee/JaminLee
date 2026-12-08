@@ -1,0 +1,26 @@
+
+---
+title: "Research"
+---
+
+## Research Interests
+
+My research interests include public policy,
+Technology policy, AI regulation, and social policy.
+
+## Ongoing Research
+
+### Research Project 1
+
+Description of my current research.
+
+### Research Project 2
+
+Description of my current research.
+
+## Research Methods
+
+- Quantitative Analysis (R, STATA, Python)
+- Statistical Modeling
+- Policy Analysis
+- Spatial Analysis
