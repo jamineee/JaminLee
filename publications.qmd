@@ -35,7 +35,21 @@ The analysis focuses on nonprofit financial dependency,
 organizational autonomy, and policy recommendations
 for improving the foster care system.
 
-[{{< bi file-earmark-pdf >}} Read Policy Paper](files/papers/texas-foster-care.pdf){.btn .btn-paper target="_blank"}
+
+::: {.callout-note collapse="true" icon="false"}
+
+## Read Policy Paper
+
+```{=html}
+<iframe
+  src="files/papers/texas-foster-care.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
+  class="paper-viewer"
+  title="Texas Foster Care Policy Paper"
+  loading="lazy">
+</iframe>
+```
+
+:::
 
 *Selected sections of the original report.*
 
@@ -61,7 +75,21 @@ exposed by Hurricane Katrina and evaluates institutional
 reforms to improve disaster response, administrative
 accountability, and professional competence.
 
-[{{< bi file-earmark-pdf >}} Read Policy Memo](files/papers/emergency-management.pdf){.btn .btn-paper target="_blank"}
+
+::: {.callout-note collapse="true" icon="false"}
+
+## Read Policy Memo
+
+```{=html}
+<iframe
+  src="files/papers/emergency-management.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
+  class="paper-viewer"
+  title="Emergency Management Policy Memo"
+  loading="lazy">
+</iframe>
+```
+
+:::
 
 ---
 
