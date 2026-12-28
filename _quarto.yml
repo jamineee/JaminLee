@@ -5,7 +5,6 @@ project:
   resources:
     - "images/**"
     - "files/**"
-    - "language.js"
 
 website:
   title: "Jamin Lee"

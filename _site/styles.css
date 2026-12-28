@@ -301,3 +301,114 @@ hr {
 .quarto-about-trestles .about-contents p {
   line-height: 1.85;
 }
+
+/* Research Status */
+
+.research-status {
+  display: inline-block;
+  background-color: #e5eddd;
+  color: #354b30;
+  border: 1px solid #b7cba8;
+  border-radius: 20px;
+  padding: 4px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+/* Academic Writing Button */
+
+.btn-paper {
+  display: inline-block;
+  background-color: #e5eddd;
+  color: #354b30 !important;
+  border: 1px solid #a8bf99;
+  border-radius: 6px;
+  padding: 10px 18px;
+  margin-top: 8px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.btn-paper:hover {
+  background-color: #354b30;
+  color: white !important;
+  text-decoration: none;
+}
+
+/* Academic Paper Information */
+
+.paper-info {
+  background-color: #edf3e7;
+  border-left: 4px solid #91b779;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 25px 0;
+  font-size: 0.95rem;
+}
+
+.paper-info p {
+  margin-bottom: 8px;
+}
+
+.paper-info p:last-child {
+  margin-bottom: 0;
+}
+
+/* Policy Memorandum Header */
+
+.memo-header {
+  border-top: 2px solid #354b30;
+  border-bottom: 2px solid #354b30;
+  background-color: #f7f9f5;
+  padding: 20px;
+  margin: 20px 0;
+}
+
+.memo-header p {
+  margin-bottom: 8px;
+}
+
+/* Embedded PDF Viewer */
+
+.paper-viewer {
+  display: block;
+  width: 100%;
+  height: 1000px;
+  border: 1px solid #dce5d6;
+  border-radius: 6px;
+  background-color: #ffffff;
+  margin: 10px 0;
+}
+
+@media (max-width: 768px) {
+  .paper-viewer {
+    height: 650px;
+  }
+}
+/* Korean Typography */
+
+html[lang="ko"] body {
+  font-family: "Pretendard",
+               "Noto Sans KR",
+               "Malgun Gothic",
+               sans-serif;
+  word-break: keep-all;
+}
+
+html[lang="ko"] p {
+  line-height: 1.85;
+}
+
+html[lang="ko"] h1,
+html[lang="ko"] h2,
+html[lang="ko"] h3 {
+  letter-spacing: -0.025em;
+}
+
+/* Language Switch */
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+}

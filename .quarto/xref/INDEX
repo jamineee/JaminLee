@@ -25,5 +25,23 @@
   },
   "writing/policy-papers/texas-foster-care.qmd": {
     "texas-foster-care.html": "a5a0fadc"
+  },
+  "ko/contact.qmd": {
+    "contact.html": "8cb7b878"
+  },
+  "ko/index.qmd": {
+    "index.html": "756dc4c7"
+  },
+  "ko/project.qmd": {
+    "project.html": "f42ef4a6"
+  },
+  "ko/publication.qmd": {
+    "publication.html": "2d20e286"
+  },
+  "ko/research.qmd": {
+    "research.html": "580a1e82"
+  },
+  "writing/policy-memos/emergency-management.qmd": {
+    "emergency-management.html": "1e778985"
   }
 }

@@ -1,0 +1,67 @@
+<script>
+function updateLanguageNavigation() {
+
+  const isKorean =
+    document.documentElement.lang.startsWith("ko") ||
+    window.location.pathname.includes("/ko/");
+
+  const pages = {
+    "Home": ["index.html", "홈"],
+    "Research": ["research.html", "연구"],
+    "Publications & Writing": ["publications.html", "보고서 및 기고"],
+    "Projects": ["projects.html", "프로젝트"],
+    "CV": ["cv.html", "이력서"],
+    "Contact": ["contact.html", "연락처"]
+  };
+
+  const currentPage =
+    window.location.pathname.split("/").pop() || "index.html";
+
+  const prefix = isKorean ? "../" : "./";
+
+  document.querySelectorAll("#quarto-header a").forEach(link => {
+
+    const menuText = link.querySelector(".menu-text");
+    const text = (menuText || link).textContent.trim();
+
+    if (text === "EN") {
+      link.href = prefix + currentPage;
+      return;
+    }
+
+    if (text === "KO") {
+      link.href = prefix + "ko/" + currentPage;
+      return;
+    }
+
+    if (pages[text]) {
+
+      const filename = pages[text][0];
+      const koreanName = pages[text][1];
+
+      link.href = prefix +
+        (isKorean ? "ko/" : "") + filename;
+
+      if (isKorean) {
+        (menuText || link).textContent = koreanName;
+      }
+    }
+
+  });
+
+  const brand = document.querySelector(".navbar-brand");
+
+  if (brand) {
+    brand.href = "./index.html";
+  }
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener(
+    "DOMContentLoaded",
+    updateLanguageNavigation
+  );
+} else {
+  updateLanguageNavigation();
+}
+</script>
