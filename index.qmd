@@ -2,11 +2,12 @@
 ---
 title: "Jamin Lee"
 subtitle: "Graduate Student | Public Policy | Emerging Technology Policy"
+page-layout: full
 about:
   template: trestles
   image: images/profile.jpg
   image-shape: rounded
-  image-width: 15em
+  image-width: 12em
   links:
     - icon: envelope
       text: Email

@@ -4,6 +4,7 @@ project:
   output-dir: _site
   resources:
     - "images/**"
+    - "files/**"
 
 website:
   title: "Jamin Lee"

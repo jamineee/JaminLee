@@ -54,57 +54,6 @@ The broader objective is to understand how political,
 economic, and institutional factors shape the policy mix
 between technological innovation and regulation.
 
-::: {.callout-note collapse="true" icon="false"}
-
-## Research Questions & Scope
-
-### Central Research Question
-
-How has Texas developed its AI policy mix in response
-to the emergence of generative AI, and what factors
-have shaped the relationship between innovation support
-and regulatory governance?
-
-### Supporting Research Questions
-
-1. How has public support for AI research and development
-   evolved since the emergence of generative AI?
-
-2. How have AI regulation and regulatory relief developed
-   alongside innovation-oriented policies?
-
-3. To what extent can public support for AI innovation
-   coexist with expanding regulatory requirements?
-
-4. What political, economic, and institutional factors
-   explain the development of this policy mix in Texas?
-
-### Research Scope
-
-- **Geographic focus:** Texas, United States
-- **Time frame:** 2022–Present
-- **Policy focus:** AI R&D, AI regulation, regulatory relief
-- **Level of analysis:** State-level technology policy
-
-### Proposed Research Approach
-
-- Legislative and regulatory document analysis
-- Analysis of public R&D funding and innovation initiatives
-- Policy timeline development
-- Institutional and political-economic analysis
-- Qualitative case study
-
-### Expected Contribution
-
-This research seeks to contribute to a better understanding
-of how innovation-oriented and regulatory policy instruments
-can coexist within emerging technology governance.
-
-Texas serves as an initial case through which broader
-questions about U.S. AI technology policy can be explored.
-
-:::
-
 ---
 
 ### Immigration Policy Research

@@ -28,16 +28,16 @@ Becca Grunkemeyer, **Jamin Lee**, and Mariyah Kazim
 [Financial Analysis]{.project-tag}
 
 This collaborative policy paper examines the Texas foster
-care crisis and the interconnected roles of government
-and nonprofit organizations in addressing systemic
-challenges.
+care crisis, Community-Based Care, and the roles of
+government and nonprofit organizations.
 
-The paper evaluates the Community-Based Care (CBC)
-model, examines the contributions of SJRC Belong and
-Texas CASA, and applies resource dependency theory to
-analyze nonprofit reliance on government funding.
+The analysis focuses on nonprofit financial dependency,
+organizational autonomy, and policy recommendations
+for improving the foster care system.
 
-[Read Policy Paper →](writing/policy-papers/texas-foster-care.qmd){.btn .btn-paper}
+[{{< bi file-earmark-pdf >}} Read Policy Paper](files/papers/texas-foster-care.pdf){.btn .btn-paper target="_blank"}
+
+*Selected sections of the original report.*
 
 ---
 
@@ -58,15 +58,10 @@ analyze nonprofit reliance on government funding.
 
 This policy memorandum examines administrative failures
 exposed by Hurricane Katrina and evaluates institutional
-reforms designed to improve disaster response capacity,
-administrative accountability, and professional competence.
+reforms to improve disaster response, administrative
+accountability, and professional competence.
 
-The analysis compares four policy alternatives using
-criteria derived from public administration theory,
-including administrative discretion, external
-accountability, and organizational fit.
-
-[Read Policy Memo →](writing/policy-memos/emergency-management.qmd){.btn .btn-paper}
+[{{< bi file-earmark-pdf >}} Read Policy Memo](files/papers/emergency-management.pdf){.btn .btn-paper target="_blank"}
 
 ---
 
