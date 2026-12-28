@@ -5,6 +5,7 @@ project:
   resources:
     - "images/**"
     - "files/**"
+    - "language.js"
 
 website:
   title: "Jamin Lee"
@@ -24,6 +25,11 @@ website:
         text: CV
       - href: contact.qmd
         text: Contact
+    right:
+      - text: "EN"
+        href: index.qmd
+      - text: "KO"
+        href: ko/index.qmd
 
   page-footer:
     left: "© 2026 Jamin Lee"
@@ -35,3 +41,6 @@ format:
     css: styles.css
     toc: false
     smooth-scroll: true
+    include-after-body:
+      - text: |
+          <script src="/JaminLee/language.js"></script>

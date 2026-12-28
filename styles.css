@@ -387,3 +387,28 @@ hr {
     height: 650px;
   }
 }
+/* Korean Typography */
+
+html[lang="ko"] body {
+  font-family: "Pretendard",
+               "Noto Sans KR",
+               "Malgun Gothic",
+               sans-serif;
+  word-break: keep-all;
+}
+
+html[lang="ko"] p {
+  line-height: 1.85;
+}
+
+html[lang="ko"] h1,
+html[lang="ko"] h2,
+html[lang="ko"] h3 {
+  letter-spacing: -0.025em;
+}
+
+/* Language Switch */
+
+.navbar-nav .nav-link.active {
+  font-weight: 600;
+}

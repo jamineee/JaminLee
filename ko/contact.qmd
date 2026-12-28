@@ -1,0 +1,30 @@
+
+---
+title: "연락처"
+toc: false
+---
+
+공공정책, 인공지능 거버넌스, 기술정책 및
+사회과학 연구와 관련된 다양한 연구 기회에 관심이 있습니다.
+
+연구 협업, 인턴십 및 기타 문의 사항이 있으시면
+아래 연락처를 통해 연락해 주시기 바랍니다.
+
+## 이메일
+
+[이메일 주소](mailto:jasmineljm9818@gmail.com)
+
+## LinkedIn
+
+[LinkedIn 프로필](https://www.linkedin.com/in/jamin-lee-240334263/)
+
+
+## 소속
+
+Bush School of Government and Public Service
+
+Texas A&M University
+
+College Station, Texas, United States
+
+[English Version](../contact.qmd)

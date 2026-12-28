@@ -1,0 +1,246 @@
+
+---
+title: "보고서 및 기고"
+toc: true
+toc-location: right
+toc-depth: 2
+---
+
+공공정책과 기술, 정책 분석 및 제안,
+그리고 언론 활동을 소개합니다.
+
+## 정책 분석 보고서
+
+### 아동에게 목소리를: 텍사스 위탁보호 위기에 대한 정부와 비영리조직의 대응 분석
+
+*2026년 11월 | 대학원 공동 연구과제*
+
+Becca Grunkemeyer, **Jamin Lee**, Mariyah Kazim
+
+텍사스 A&M 대학교 부시스쿨
+
+[아동복지]{.project-tag}
+[비영리조직]{.project-tag}
+[공공행정]{.project-tag}
+[재정 분석]{.project-tag}
+
+본 보고서는 텍사스주의 아동위탁보호제도가 직면한
+문제와 이에 대응하는 정부 및 비영리조직의
+역할을 분석합니다.
+
+지역사회 기반 보호체계(Community-Based Care)의
+운영과 한계를 검토하고, SJRC Belong과
+Texas CASA의 사례를 바탕으로 비영리조직의
+서비스 제공 및 정책 옹호 활동을 분석했습니다.
+
+또한 자원의존이론에 기반해 정부 재정지원에
+대한 비영리조직의 의존성 및 조직의 자율성 간
+관계를 분석했고 정책적 개선방안을 제시하였습니다.
+
+::: {.callout-note collapse="true" icon="false"}
+
+## 정책 보고서 열람 (영문)
+
+*원본 보고서의 주요 발췌본입니다.*
+
+```{=html}
+<iframe
+  src="../files/papers/texas-foster-care.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
+  class="paper-viewer"
+  title="텍사스 위탁보호제도 정책 보고서"
+  loading="lazy">
+</iframe>
+```
+
+:::
+
+---
+
+## 정책 메모
+
+### 재난관리체계와 행정 책임성 개선방안
+
+*2026년 11월 3일 | 대학원 수업과제*
+
+**Jamin Lee**
+
+텍사스 A&M 대학교 부시스쿨
+
+[재난관리]{.project-tag}
+[행정 책임성]{.project-tag}
+[공공행정]{.project-tag}
+[정책 분석]{.project-tag}
+
+허리케인 카트리나를 사례로
+미국의 재난 대응체계와 행정 책임성
+개선방안을 분석한 정책 메모입니다.
+
+행정적 재량권, 외부 책임성, 전문성과 조직구조의
+적합성을 기준으로 활용해 네 가지
+정책 대안을 비교하였습니다. 현장 지휘체계, 선제적 자원 배치,
+재난관리 책임자의 전문성 확보를 바탕으로 한
+제도적 개선방안을 제시하였습니다.
+
+::: {.callout-note collapse="true" icon="false"}
+
+## 정책 메모 열람 (영문)
+
+```{=html}
+<iframe
+  src="../files/papers/emergency-management.pdf#toolbar=0&navpanes=0&scrollbar=1&view=FitH"
+  class="paper-viewer"
+  title="재난관리 및 행정 책임성 정책 메모"
+  loading="lazy">
+</iframe>
+```
+
+:::
+
+---
+
+## 언론 활동
+
+### 경기일보
+
+**경기도 청년들은 왜 서울로 떠나는가?**
+
+*7부작 기획보도 | 2024년 7월 – 8월*
+
+**역할: 팀장 및 취재기자**
+
+[지역 불균형]{.project-tag}
+[청년정책]{.project-tag}
+[기획보도]{.project-tag}
+
+::: {.columns}
+
+::: {.column width="65%"}
+
+경기도 청년들이 취업, 교육, 문화생활 등의
+기회를 찾아 서울로 이동하는 현상을 분석한
+7부작 기획보도입니다.
+
+지역 간 기회 격차와 청년들이 지역사회에서
+경험하는 어려움을 취재하여 경기일보에
+연재하였습니다.
+
+경기도 청년 정책 조사, 타 지역 청년 정책 내용 분석, 
+인터뷰 진행과 더불어 
+팀장으로서 경기일보 및 취재원과의 소통 및 조율을 담당했습니다.
+
+**총 7편 기획**
+
+:::
+
+::: {.column width="35%"}
+
+[![경기일보 지면](../images/gyeonggi-ilbo.png)](../images/gyeonggi-ilbo.png)
+
+*2024년 8월 13일*
+
+:::
+
+:::
+
+::: {.callout-note collapse="true" icon="false"}
+
+## 기사 열람
+
+### 담당 역할
+
+- 취재팀, 경기일보 및 인터뷰 참여자 간 소통
+- 전체 취재 과정 및 일정 조율
+- 여주, 이천, 파주, 고양, 분당 등 현장 취재
+
+### 게재 기사
+
+**01. 경기도 청년들의 서울 이동 현상**
+
+[기사 링크](https://www.kyeonggi.com/article/20240728580232)
+
+**02. 일자리와 인프라: 청년들이 서울을 선택하는 이유**
+
+[기사 링크](https://www.kyeonggi.com/article/20240728580234)
+
+**03. 교육 기회를 찾아 서울로 향하는 청년들**
+
+[기사 링크](https://www.kyeonggi.com/article/20240806580345)
+
+**04. 취업을 위해 서울로 이동하는 경기도 청년들**
+
+[기사 링크](https://www.kyeonggi.com/article/20240812580315)
+
+**05. 전시와 공연: 서울의 문화생활**
+
+[기사 링크](https://www.kyeonggi.com/article/20240820580226)
+
+**06. 일자리, 문화, 교육과 청년 인구 이동**
+
+[기사 링크](https://www.kyeonggi.com/article/20240826580353)
+
+**07. 지역에서 미래를 꿈꿀 수 있도록**
+
+[기사 링크](https://www.kyeonggi.com/article/20240826580357)
+
+:::
+
+---
+
+### 아주대학보
+
+**취재기자 및 부편집장**
+
+*2021년 3월 – 2023년 8월*
+
+[언론]{.project-tag}
+[사회문제]{.project-tag}
+[편집 및 조직관리]{.project-tag}
+
+약 2년 6개월 동안 대학신문 기자로 활동하며
+사회문제, 대학사회, 문화 및 공공이슈를
+다룬 기사 50편을 작성하였습니다.
+
+**기사 50편 작성 | 기자 15명 규모의 편집 조직**
+
+::: {.callout-note collapse="true" icon="false"}
+
+## 활동 소개 및 대표 기사
+
+### 취재 활동
+
+- 대학신문 기사 50편 작성
+- 교수, 전문가 및 다양한 이해관계자 인터뷰
+- 사회문제, 대학사회 및 문화 관련 취재
+
+### 편집 및 조직관리
+
+2023년 1학기 부편집장으로 활동하며
+15명 규모의 기자 조직 운영에 참여하였습니다.
+
+- 취재 및 편집 업무 프로세스 개선
+- 기사 발행 일정 조율
+- 수습기자 교육 및 취재 지원
+
+### 대표 기사
+
+**자기계발의 압박을 경험하는 청년들**
+
+2022년 6월 10일
+
+[기사 링크](https://press.ajou.ac.kr/news/articleView.html?idxno=2875)
+
+**비인간 행위성의 영향을 받는 인간: 임승유에 관하여**
+
+2023년 3월 2일
+
+[기사 링크](https://press.ajou.ac.kr/news/articleView.html?idxno=3222)
+
+**3년 만에 돌아온 아주대학교 축제**
+
+2022년 10월 12일
+
+[기사 링크](https://press.ajou.ac.kr/news/articleView.html?idxno=3026)
+
+:::
+
+[English Version](../publications.qmd)
