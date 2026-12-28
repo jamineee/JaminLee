@@ -1,0 +1,123 @@
+
+---
+title: "이력서"
+toc: true
+toc-location: right
+toc-depth: 2
+---
+
+::: {.cv-download}
+
+[영문 CV 열람 (PDF)](../files/Jamin_Lee_CV.pdf){.btn .btn-cv target="_blank"}
+
+:::
+
+## 학력
+
+### 텍사스 A&M 대학교 (Texas A&M University)
+
+**공공정책 및 행정학 석사과정 (MPSA)**
+
+Bush School of Government and Public Service
+
+*2026년 – 현재*
+
+- 공공정책 분석(Public policy analysis track, concentration in Technology policy)
+
+### 아주대학교
+
+**사회학 학사**
+
+**응용인공지능 공학사**
+
+---
+
+## 연구 및 근무 경력
+
+### 텍사스 A&M 대학교 LEDR 연구소
+
+**Student Technician**
+
+*2026년 9월 – 현재*
+
+- 미국 이민정책 분석 연구 참여
+- R을 활용한 데이터 처리 및 분석
+- 대규모 언어모델 기반 텍스트 데이터 처리
+
+### 링글 (Ringle)
+
+**교육 콘텐츠 제작**
+
+*2026년 1월 – 5월*
+
+- 영어 교육 콘텐츠 제작 업무(트렌드 및 시사이슈, 비즈니스 영어 커리큘럼 제작)
+
+### 아주대학교
+
+**수업 조교 (Teaching Assistant)**
+
+*2023년 9월 – 12월*
+
+- 인공지능융합학과 '빅데이터 개론'과목 수업 운영 및 학습 지원 업무
+
+---
+
+## 언론 활동
+
+### 경기일보
+
+**기획보도 팀장 및 취재기자**
+
+*2024년 7월 – 8월*
+
+- 경기도 청년의 서울 이동과 지역 불균형 관련 취재
+- 7부작 기획기사 작성 및 게재
+- 취재팀 및 외부 이해관계자 간 소통
+
+### 아주대학보
+
+**취재기자 및 부편집장**
+
+*2021년 3월 – 2023년 8월*
+
+- 기사 50편 작성
+- 기자 15명 규모의 편집 조직 운영 참여
+- 취재 및 편집 업무 조율
+- 수습기자 교육 지원
+
+---
+
+## 수상내역
+
+- 아주대학교-Google AI 캡스톤디자인 대회 우수상
+- 수원시장 표창
+- Chan-U Ryu Fellowship / Heep End Graduate Fellowship
+
+---
+
+## 기술 및 연구 역량
+
+### 프로그래밍 및 데이터 분석
+
+[Python]{.project-tag}
+[R]{.project-tag}
+[자연어 처리]{.project-tag}
+[LLM]{.project-tag}
+[머신러닝]{.project-tag}
+[통계 분석]{.project-tag}
+
+### 정책 및 사회과학 연구
+
+- 공공정책 분석
+- 정량적 연구방법론
+- 정성적 연구방법론
+- 인터뷰 및 현장조사
+- 정책 보고서 작성
+- 정책 메모 작성
+
+### 언어
+
+- 한국어: 원어민
+- 영어: 상급
+
+[English Version](../cv.qmd)
