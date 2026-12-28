@@ -1,6 +1,6 @@
 
 ---
-title: "이력서"
+title: "Resume"
 toc: true
 toc-location: right
 toc-depth: 2
@@ -8,7 +8,7 @@ toc-depth: 2
 
 ::: {.cv-download}
 
-[영문 CV 열람 (PDF)](../files/Jamin_Lee_CV.pdf){.btn .btn-cv target="_blank"}
+[CV(ENG)](../files/Jamin_Lee_CV.pdf){.btn .btn-cv target="_blank"}
 
 :::
 
