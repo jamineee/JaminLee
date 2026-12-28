@@ -1,26 +1,139 @@
 
 ---
 title: "Research"
+toc: true
+toc-location: right
+toc-title: "Contents"
+toc-depth: 2
 ---
+
+My research interests lie at the intersection of public
+policy, technological innovation, and society.
+
+I am particularly interested in how governments respond
+to emerging technologies through research and development
+support, regulatory frameworks, and institutional change.
 
 ## Research Interests
 
-My research interests include public policy,
-Technology policy, AI regulation, and social policy.
+[AI Governance]{.project-tag}
+[Technology Policy]{.project-tag}
+[Innovation Policy]{.project-tag}
+[Regulatory Governance]{.project-tag}
+[Computational Social Science]{.project-tag}
+[Public Policy Analysis]{.project-tag}
 
-## Ongoing Research
+---
 
-### Research Project 1
+## Current Research
 
-Description of my current research.
+### AI Innovation and Regulatory Policy: A Texas Case Study
 
-### Research Project 2
+[Research in Progress]{.research-status}
 
-Description of my current research.
+*Independent Research*
 
-## Research Methods
+[AI Governance]{.project-tag}
+[AI R&D]{.project-tag}
+[Regulatory Policy]{.project-tag}
+[State-Level Policy]{.project-tag}
+[Policy Mix]{.project-tag}
 
-- Quantitative Analysis (R, STATA, Python)
-- Statistical Modeling
-- Policy Analysis
-- Spatial Analysis
+This research explores how U.S. technology policy has
+evolved since the emergence of generative artificial
+intelligence, with particular attention to the relationship
+between public support for AI research and development
+(R&D) and the development of regulatory frameworks.
+
+Using Texas as an initial case study, the project examines
+how state-level policymakers have combined public support
+for AI innovation with new regulatory requirements and
+regulatory relief.
+
+The broader objective is to understand how political,
+economic, and institutional factors shape the policy mix
+between technological innovation and regulation.
+
+::: {.callout-note collapse="true" icon="false"}
+
+## Research Questions & Scope
+
+### Central Research Question
+
+How has Texas developed its AI policy mix in response
+to the emergence of generative AI, and what factors
+have shaped the relationship between innovation support
+and regulatory governance?
+
+### Supporting Research Questions
+
+1. How has public support for AI research and development
+   evolved since the emergence of generative AI?
+
+2. How have AI regulation and regulatory relief developed
+   alongside innovation-oriented policies?
+
+3. To what extent can public support for AI innovation
+   coexist with expanding regulatory requirements?
+
+4. What political, economic, and institutional factors
+   explain the development of this policy mix in Texas?
+
+### Research Scope
+
+- **Geographic focus:** Texas, United States
+- **Time frame:** 2022–Present
+- **Policy focus:** AI R&D, AI regulation, regulatory relief
+- **Level of analysis:** State-level technology policy
+
+### Proposed Research Approach
+
+- Legislative and regulatory document analysis
+- Analysis of public R&D funding and innovation initiatives
+- Policy timeline development
+- Institutional and political-economic analysis
+- Qualitative case study
+
+### Expected Contribution
+
+This research seeks to contribute to a better understanding
+of how innovation-oriented and regulatory policy instruments
+can coexist within emerging technology governance.
+
+Texas serves as an initial case through which broader
+questions about U.S. AI technology policy can be explored.
+
+:::
+
+---
+
+### Immigration Policy Research
+
+[Research in Progress]{.research-status}
+
+**Student Technician**
+
+*Lab for Economic Development Research*
+
+*Texas A&M University | September 2026 – Present*
+
+[Immigration Policy]{.project-tag}
+[Text Analysis]{.project-tag}
+[LLMs]{.project-tag}
+[R]{.project-tag}
+
+Supporting ongoing immigration policy research through
+large-scale text data processing and computational analysis.
+
+My work involves using R and Large Language Models to
+process and analyze textual datasets for academic research.
+
+---
+
+## Research Reports
+
+Selected empirical research and analytical studies
+exploring public policy and social issues through
+quantitative and qualitative research methods.
+
+*Coming soon.*

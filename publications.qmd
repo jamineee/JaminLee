@@ -7,11 +7,82 @@ toc-title: "Contents"
 toc-depth: 2
 ---
 
-My writing explores social issues, regional inequality,
-youth experiences, and public affairs through
-journalism and research-informed storytelling.
+My writing explores the intersection of public policy,
+technology, and society through policy analysis,
+evidence-based recommendations, journalism,
+and research-informed storytelling.
 
-## Gyeonggi Ilbo (경기일보)
+## Policy Papers
+
+### Giving Voices to Children: An Analysis of Government and Nonprofit Responses to the Texas Foster Care Child Crisis
+
+*November 2026 | Graduate Coursework*
+
+Becca Grunkemeyer, **Jamin Lee**, and Mariyah Kazim
+
+*Bush School of Government and Public Service, Texas A&M University*
+
+[Child Welfare]{.project-tag}
+[Nonprofit Management]{.project-tag}
+[Public Administration]{.project-tag}
+[Financial Analysis]{.project-tag}
+
+This collaborative policy paper examines the Texas foster
+care crisis and the interconnected roles of government
+and nonprofit organizations in addressing systemic
+challenges.
+
+The paper evaluates the Community-Based Care (CBC)
+model, examines the contributions of SJRC Belong and
+Texas CASA, and applies resource dependency theory to
+analyze nonprofit reliance on government funding.
+
+[Read Policy Paper →](writing/policy-papers/texas-foster-care.qmd){.btn .btn-paper}
+
+---
+
+## Policy Memos
+
+### Reforming Emergency Management and Administrative Accountability
+
+*November 3, 2026 | Graduate Coursework*
+
+**Jamin Lee**
+
+*Bush School of Government and Public Service, Texas A&M University*
+
+[Emergency Management]{.project-tag}
+[Administrative Accountability]{.project-tag}
+[Public Administration]{.project-tag}
+[Disaster Policy]{.project-tag}
+
+This policy memorandum examines administrative failures
+exposed by Hurricane Katrina and evaluates institutional
+reforms designed to improve disaster response capacity,
+administrative accountability, and professional competence.
+
+The analysis compares four policy alternatives using
+criteria derived from public administration theory,
+including administrative discretion, external
+accountability, and organizational fit.
+
+[Read Policy Memo →](writing/policy-memos/emergency-management.qmd){.btn .btn-paper}
+
+---
+
+## Policy Commentary
+
+Independent perspectives on artificial intelligence,
+emerging technologies, regulatory governance,
+and contemporary public policy issues.
+
+*Coming soon.*
+
+---
+
+## Journalism & Media
+
+### Gyeonggi Ilbo (경기일보)
 
 **Youth in Gyeonggi Province: Why Do They Leave for Seoul?**
 
@@ -109,7 +180,7 @@ titles are provided for international readers.*
 
 ---
 
-## Ajou University Newspaper (아주대학보)
+### Ajou University Newspaper (아주대학보)
 
 **Reporter & Deputy Editor**
 

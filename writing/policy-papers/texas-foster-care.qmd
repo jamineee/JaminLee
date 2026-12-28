@@ -1,0 +1,111 @@
+
+---
+title: "Giving Voices to Children"
+subtitle: "An Analysis of Government and Nonprofit Responses to the Texas Foster Care Child Crisis"
+author:
+  - Becca Grunkemeyer
+  - Jamin Lee
+  - Mariyah Kazim
+date: "2026-11"
+toc: true
+toc-location: right
+toc-depth: 2
+page-layout: full
+---
+
+[← Back to Publications & Writing](../../publications.qmd)
+
+::: {.paper-info}
+
+**Type:** Collaborative Policy Paper
+
+**Institution:** Bush School of Government and Public Service,
+Texas A&M University
+
+**Date:** November 2026
+
+**Keywords:** Child Welfare, Community-Based Care,
+Nonprofit Management, Resource Dependency
+
+:::
+
+## Executive Summary
+
+This report examines the Texas government's response to
+the foster care crisis and the complementary roles of
+SJRC Belong and Texas CASA.
+
+The analysis focuses on the transition from the legacy
+Department of Family and Protective Services (DFPS)
+model to Community-Based Care (CBC), evaluating its
+institutional implications, financial resources,
+and service delivery outcomes.
+
+The report also applies resource dependency theory to
+examine how government funding shapes nonprofit capacity,
+organizational autonomy, and policy advocacy.
+
+## Key Findings
+
+- Community-Based Care creates opportunities for localized
+  service delivery, although evidence of improved child
+  outcomes remains mixed.
+
+- SJRC Belong and Texas CASA demonstrate distinct but
+  complementary nonprofit contributions through direct
+  service provision and legislative advocacy.
+
+- Both organizations rely heavily on public funding,
+  creating potential tensions between financial stability
+  and organizational autonomy.
+
+- Nonprofit participation cannot independently resolve
+  underlying resource shortages or replace effective
+  government oversight.
+
+## Financial Analysis
+
+| Organization / Program | FY2025 Expenditures |
+|---|---:|
+| Texas Community-Based Care | $528.3 million |
+| SJRC Texas | $77.4 million |
+| Texas CASA | $40.3 million |
+
+These expenditures represent different organizational
+and programmatic scopes and should not be interpreted
+as directly comparable measures of cost efficiency.
+
+## Policy Recommendations
+
+- Maintain Community-Based Care while strengthening
+  government financial and administrative support.
+
+- Improve coordination between DFPS and nonprofit
+  contractors.
+
+- Develop performance measures that account for
+  regional conditions and resource availability.
+
+- Encourage nonprofit revenue diversification while
+  maintaining essential public funding.
+
+## Selected Report Sections
+
+The document below contains selected sections of the
+original collaborative report, including the executive
+summary, policy analysis, and recommendations.
+
+```{=html}
+<iframe
+  class="paper-viewer"
+  src="../../files/papers/texas-foster-care.pdf#view=FitH"
+  title="Texas Foster Care Policy Report">
+</iframe>
+```
+
+---
+
+*Originally prepared as collaborative graduate coursework
+at Texas A&M University. This work has not been peer-reviewed.*
+
+[← Back to Publications & Writing](../../publications.qmd)
