@@ -18,18 +18,19 @@ website:
       - href: research.qmd
         text: Research
       - href: publications.qmd
-        text: Publications
+        text: "Publications & Writing"
       - href: projects.qmd
         text: Projects
       - href: cv.qmd
         text: CV
       - href: contact.qmd
         text: Contact
+
     right:
-      - text: "EN"
-        href: index.qmd
-      - text: "KO"
-        href: ko/index.qmd
+      - href: index.qmd
+        text: EN
+      - href: ko/index.qmd
+        text: KO
 
   page-footer:
     left: "© 2026 Jamin Lee"
@@ -41,6 +42,4 @@ format:
     css: styles.css
     toc: false
     smooth-scroll: true
-    include-after-body:
-      - text: |
-          <script src="/JaminLee/language.js"></script>
+    include-after-body: language.html
