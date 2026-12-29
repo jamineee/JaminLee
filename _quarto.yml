@@ -1,4 +1,3 @@
-
 project:
   type: website
   output-dir: _site
@@ -41,4 +40,54 @@ format:
     css: styles.css
     toc: false
     smooth-scroll: true
-    include-after-body: language.html
+    include-after-body:
+      text: |
+        <script>
+        (function () {
+          function updateLanguageNavigation() {
+            const pages = {
+              "index.html": ["Home", "홈"],
+              "research.html": ["Research", "연구"],
+              "publications.html": ["Publications & Writing", "보고서 및 기고"],
+              "projects.html": ["Projects", "프로젝트"],
+              "cv.html": ["CV", "이력서"],
+              "contact.html": ["Contact", "연락처"]
+            };
+            const path = window.location.pathname;
+            const korean = /^ko(?:-|$)/i.test(document.documentElement.lang) ||
+              /\/ko\/(?:[^/]*\.html)?$/.test(path);
+            const current = path.split("/").pop() || "index.html";
+            const page = pages[current] ? current : "index.html";
+            // Relative to the document, both GitHub project sites and local files work.
+            const root = korean ? "../" : "./";
+            const destination = (file, ko) => root + (ko ? "ko/" : "") + file;
+            function mark(link, active) {
+              link.classList.toggle("active", active);
+              if (active) link.setAttribute("aria-current", "page");
+              else link.removeAttribute("aria-current");
+            }
+            document.querySelectorAll("#quarto-header .navbar .nav-link").forEach(link => {
+              const label = link.querySelector(".menu-text") || link;
+              const name = label.textContent.trim();
+              if (name === "EN" || name === "KO") {
+                const ko = name === "KO";
+                link.href = destination(page, ko);
+                mark(link, ko === korean);
+                return;
+              }
+              const file = Object.keys(pages).find(key => pages[key].includes(name));
+              if (!file) return;
+              link.href = destination(file, korean);
+              label.textContent = pages[file][korean ? 1 : 0];
+              mark(link, page === file);
+            });
+            const brand = document.querySelector("#quarto-header .navbar-brand");
+            if (brand) brand.href = destination("index.html", korean);
+          }
+          if (document.readyState === "loading") {
+            document.addEventListener("DOMContentLoaded", updateLanguageNavigation);
+          } else {
+            updateLanguageNavigation();
+          }
+        })();
+        </script>
